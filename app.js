@@ -27,12 +27,12 @@ app.use("/api", timeRouter);
 
 
 
-app.use((req, res) => {
+
   app.use("/api/users", userRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
-});
+
 
 const port = process.env.PORT || 3000;
 const server = app.listen(port, () => {
